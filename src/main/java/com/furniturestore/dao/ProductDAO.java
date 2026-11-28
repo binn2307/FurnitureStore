@@ -11,7 +11,7 @@ public class ProductDAO {
 
     private static final String SELECT_BASE =
         "SELECT p.id, p.name, p.price, p.description, p.image, p.category_id, " +
-        "       c.name AS category_name " +
+        "       c.name AS category_name, c.slug AS category_slug " +
         "FROM products p LEFT JOIN categories c ON p.category_id = c.id ";
 
     private Product mapRow(ResultSet rs) throws SQLException {
@@ -23,6 +23,7 @@ public class ProductDAO {
         p.setImage(rs.getString("image"));
         p.setCategoryId(rs.getInt("category_id"));
         p.setCategoryName(rs.getString("category_name"));
+        p.setCategorySlug(rs.getString("category_slug"));
         return p;
     }
 

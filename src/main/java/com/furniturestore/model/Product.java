@@ -10,6 +10,8 @@ public class Product {
     private String image;
     private int categoryId;
     private String categoryName;   // lấy từ JOIN để hiện lên giao diện
+    private String categorySlug;
+    
     public int getId() {
         return id;
     }
@@ -51,5 +53,11 @@ public class Product {
     }
     public void setCategoryName(String categoryName) {
         this.categoryName = categoryName;
+    }
+    public String getCategorySlug() {
+        return categorySlug;
+    }
+    public void setCategorySlug(String categorySlug) {
+        this.categorySlug = categorySlug;
     }
 }

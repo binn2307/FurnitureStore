@@ -652,3 +652,5 @@ ul { margin: 0; }
   .look { grid-template-columns: 1fr; }
   .look__cell--wide, .look__cell--tall { grid-column: auto; grid-row: auto; }
 }
+.wish { padding: 0; line-height: 0; }
+.wish svg { display: block; }
