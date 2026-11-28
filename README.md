@@ -7,7 +7,7 @@
 2. Mở MySQL, chạy file `database/furniture_store.sql`
 3. Copy `src/main/resources/db.properties.example`
    thành `src/main/resources/db.properties`, điền user/password MySQL của bạn
-4. Chạy lệnh .\deploy-war.ps1
+4. Chạy lệnh .\deploy-war.ps1. Nếu đang khởi động server tomcat thì đợi 15s để Deployment, sau đó tải lại trang. Nếu chưa khởi động thì: 
 5. Vào foler \tomcat\apache-tomcat-10.1.61\bin chạy file startup.bat để khởi động server
 6. Truy cập http://localhost:9090/FurnitureStore/
 
