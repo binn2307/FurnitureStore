@@ -9,10 +9,8 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- helpers ---------- */
-  function money(n, dec) {
-    return '$' + Number(n).toLocaleString('en-US', {
-      minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0
-    });
+  function money(n) {
+  return Number(n).toLocaleString('vi-VN') + ' ₫';
   }
   function lockScroll(on) {
     document.body.style.overflow = on ? 'hidden' : '';

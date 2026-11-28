@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Máy chủ: 127.0.0.1
--- Thời gian đã tạo: Th10 28, 2026 lúc 09:35 AM
+-- Thời gian đã tạo: Th10 28, 2026 lúc 02:58 PM
 -- Phiên bản máy phục vụ: 10.4.32-MariaDB
 -- Phiên bản PHP: 8.2.12
 
@@ -40,9 +40,11 @@ CREATE TABLE `categories` (
 --
 
 INSERT INTO `categories` (`id`, `name`, `slug`) VALUES
-(1, 'Phòng khách', 'living'),
-(2, 'Phòng ngủ', 'bedroom'),
-(3, 'Phòng ăn', 'dinning');
+(1, 'sofa', 'sofas'),
+(2, 'giường', 'bed'),
+(3, 'đèn', 'lighting'),
+(4, 'bàn và kệ', 'living'),
+(5, 'thảm', 'textiles');
 
 -- --------------------------------------------------------
 
@@ -121,7 +123,7 @@ ALTER TABLE `user`
 -- AUTO_INCREMENT cho bảng `categories`
 --
 ALTER TABLE `categories`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=6;
 
 --
 -- AUTO_INCREMENT cho bảng `products`
