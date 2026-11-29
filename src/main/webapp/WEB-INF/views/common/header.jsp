@@ -41,7 +41,7 @@
         <a href="#lookbook">Lookbook</a>
         <a href="#craft">Our craft</a>
         <a href="#reviews">Reviews</a>
-        <a href="${pageContext.request.contextPath}/product-detail" class="nav__cta btn btn--line btn--sm">View a product</a>
+        <a href="${pageContext.request.contextPath}/home#shop" class="nav__cta btn btn--line btn--sm">View a product</a>
       </nav>
 
       <div class="header__tools">
@@ -70,9 +70,11 @@
               </a>
             </c:if>
 
-            <a href="${pageContext.request.contextPath}/logout" class="btn btn--line btn--sm" title="Đăng xuất">
-              Logout
-            </a>
+            <form action="${pageContext.request.contextPath}/logout" method="post" style="display:inline;">
+              <button type="submit" class="btn btn--line btn--sm" title="Đăng xuất">
+                Logout
+              </button>
+            </form>
           </c:otherwise>
         </c:choose>
 

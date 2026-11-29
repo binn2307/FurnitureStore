@@ -29,6 +29,14 @@ public class LoginServlet extends HttpServlet {
             }
             return;
         }
+        HttpSession newSession = req.getSession(false);
+        if (newSession != null) {
+            Object success = newSession.getAttribute("success");
+            if (success != null) {
+                req.setAttribute("success", success);
+                newSession.removeAttribute("success");
+            }
+        }
         req.getRequestDispatcher("/WEB-INF/views/guest/login.jsp").forward(req, resp);
     }
 
@@ -38,11 +46,22 @@ public class LoginServlet extends HttpServlet {
         req.setCharacterEncoding("UTF-8");
         String username = req.getParameter("username");
         String password = req.getParameter("password");
+        if (username == null || username.trim().isEmpty()
+                || password == null || password.isEmpty()) {
+            req.setAttribute("error", "Vui lòng nhập tên đăng nhập và mật khẩu!");
+            req.getRequestDispatcher("/WEB-INF/views/guest/login.jsp").forward(req, resp);
+            return;
+        }
+        username = username.trim();
 
         try {
             User user = userDAO.login(username, password);
             if (user != null) {
-                HttpSession session = req.getSession();
+                HttpSession oldSession = req.getSession(false);
+                if (oldSession != null) {
+                    oldSession.invalidate();
+                }
+                HttpSession session = req.getSession(true);
                 session.setAttribute("account", user);
 
                 if ("ADMIN".equalsIgnoreCase(user.getRole())) {
