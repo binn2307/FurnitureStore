@@ -15,26 +15,43 @@
 
         <div class="d-flex align-items-center h-custom-2 px-5 ms-xl-4 mt-5 pt-5 pt-xl-0 mt-xl-n5">
 
-          <form style="width: 23rem;">
+          <form action="${pageContext.request.contextPath}/login" method="post" style="width: 23rem;">
 
             <h3 class="fw-normal mb-3 pb-3" style="letter-spacing: 1px;">Log in</h3>
 
+            <c:if test="${not empty error}">
+              <div class="alert alert-danger py-2 mb-3" role="alert">
+                ${error}
+              </div>
+            </c:if>
+
+            <c:if test="${not empty success}">
+              <div class="alert alert-success py-2 mb-3" role="alert">
+                ${success}
+              </div>
+            </c:if>
+
             <div data-mdb-input-init class="form-outline mb-4">
-              <input type="email" id="form2Example18" class="form-control form-control-lg" />
-              <label class="form-label" for="form2Example18">Email address</label>
+              <input type="text" id="form2Example18" name="username" value="${param.username}"
+                     class="form-control form-control-lg" required />
+              <label class="form-label" for="form2Example18">Username</label>
             </div>
 
             <div data-mdb-input-init class="form-outline mb-4">
-              <input type="password" id="form2Example28" class="form-control form-control-lg" />
+              <input type="password" id="form2Example28" name="password"
+                     class="form-control form-control-lg" required />
               <label class="form-label" for="form2Example28">Password</label>
             </div>
 
             <div class="pt-1 mb-4">
-              <button data-mdb-button-init data-mdb-ripple-init class="btn btn-info btn-lg btn-block" type="button">Login</button>
+              <button data-mdb-button-init data-mdb-ripple-init
+                      class="btn btn-info btn-lg btn-block" type="submit">Login</button>
             </div>
 
             <p class="small mb-5 pb-lg-2"><a class="text-muted" href="#!">Forgot password?</a></p>
-            <p>Don't have an account? <a href="#!" class="link-info">Register here</a></p>
+            <p>Don't have an account?
+              <a href="${pageContext.request.contextPath}/register" class="link-info">Register here</a>
+            </p>
 
           </form>
 

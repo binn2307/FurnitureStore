@@ -1,3 +1,5 @@
+<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,8 +14,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-<link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/vendor/bootstrap.min.css">
-<link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -26,7 +28,7 @@
   <!-- ===== header ===== -->
   <header class="header" id="header">
     <div class="wrap header__bar">
-      <a class="brand" href="#top" aria-label="Hearth — home">
+      <a class="brand" href="${pageContext.request.contextPath}/home" aria-label="Hearth — home">
         <span class="brand__mark" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-.6.1-1.2.3-1.7C7 10 6 12 6 14a6 6 0 0 0 12 0c0-4-3-8-6-11Z"/></svg>
         </span>
@@ -46,9 +48,34 @@
         <button class="icon-btn" type="button" aria-label="Search products">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         </button>
-        <button class="icon-btn" type="button" aria-label="Your account">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
-        </button>
+
+        <%-- Phân quyền hiển thị khu vực Tài khoản --%>
+        <c:choose>
+          <%-- 1. Chưa đăng nhập: bấm icon tài khoản để sang trang /login --%>
+          <c:when test="${empty sessionScope.account}">
+            <a class="icon-btn" href="${pageContext.request.contextPath}/login" aria-label="Your account" title="Đăng nhập">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+            </a>
+          </c:when>
+
+          <%-- 2. Đã đăng nhập: hiện tên, nút Admin (nếu là ADMIN) và nút Logout --%>
+          <c:otherwise>
+            <span style="font-size: 0.9rem; font-weight: 500; margin: 0 6px;">
+              Hi, <strong>${sessionScope.account.fullName}</strong>
+            </span>
+
+            <c:if test="${sessionScope.account.role == 'ADMIN'}">
+              <a href="${pageContext.request.contextPath}/admin/dashboard" class="btn btn--line btn--sm" style="margin-right: 4px;">
+                Admin
+              </a>
+            </c:if>
+
+            <a href="${pageContext.request.contextPath}/logout" class="btn btn--line btn--sm" title="Đăng xuất">
+              Logout
+            </a>
+          </c:otherwise>
+        </c:choose>
+
         <button class="icon-btn" type="button" id="cartOpen" aria-label="Open cart" aria-haspopup="dialog">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
           <span class="cart-count" id="cartCount" aria-hidden="true">0</span>
@@ -81,11 +108,10 @@
         <span class="val" id="cartTotal">$0.00</span>
       </div>
       <p class="cart__note">Shipping &amp; taxes calculated at checkout. Free delivery over $250.</p>
-      <a href="#" class="btn btn--ember btn--block">
+      <a href="${pageContext.request.contextPath}/checkout" class="btn btn--ember btn--block">
         Checkout
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </div>
   </aside>
   <main id="main">
-    
