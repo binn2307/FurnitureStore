@@ -31,7 +31,7 @@ public class AuthorizationFilter implements Filter {
         User user = (session != null) ? (User) session.getAttribute("account") : null;
 
         // 2. Chặn khu vực chỉ dành cho ADMIN (/admin/*)
-        if (path.startsWith("/admin")) {
+        if (path.equals("/admin") || path.startsWith("/admin/")) {
             if (user == null) {
                 response.sendRedirect(contextPath + "/login");
                 return;
@@ -43,7 +43,7 @@ public class AuthorizationFilter implements Filter {
         }
 
         // 3. Chặn các trang yêu cầu đăng nhập của khách hàng
-        if (path.startsWith("/cart") || path.startsWith("/checkout") || path.startsWith("/profile") || path.startsWith("/orders")) {
+        if (isProtectedPath(path)) {
             if (user == null) {
                 response.sendRedirect(contextPath + "/login");
                 return;
@@ -51,5 +51,16 @@ public class AuthorizationFilter implements Filter {
         }
 
         chain.doFilter(request, response);
+    }
+
+    private boolean isProtectedPath(String path) {
+        return matchesPath(path, "/cart")
+                || matchesPath(path, "/checkout")
+                || matchesPath(path, "/profile")
+                || matchesPath(path, "/orders");
+    }
+
+    private boolean matchesPath(String path, String prefix) {
+        return path.equals(prefix) || path.startsWith(prefix + "/");
     }
 }

@@ -4,7 +4,11 @@
 <%@ include file="/WEB-INF/views/common/header.jsp" %>
 <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> / <a href="index.html#shop">Sofas</a> / <span>Alder Two-Seat Sofa</span>
+        <a href="${pageContext.request.contextPath}/home">Home</a> /
+        <a href="${pageContext.request.contextPath}/home#shop">
+          <c:out value="${empty product.categoryName ? 'Sản phẩm' : product.categoryName}"/>
+        </a> /
+        <span><c:out value="${product.name}"/></span>
       </nav>
     </div>
 
@@ -14,7 +18,16 @@
       <div class="gallery">
         <div class="gallery__main">
           <span class="gallery__badge">Best seller</span>
-          <img 	src="${pageContext.request.contextPath}/assets/images/pd-1.jpg" alt="Alder two-seat sofa in oatmeal wool, front three-quarter view" id="galleryMain" width="1200" height="1200">
+          <c:choose>
+            <c:when test="${not empty product.image}">
+              <img src="${pageContext.request.contextPath}/assets/images/${product.image}"
+                   alt="<c:out value="${product.name}"/>" id="galleryMain" width="1200" height="1200">
+            </c:when>
+            <c:otherwise>
+              <img src="${pageContext.request.contextPath}/assets/images/pd-1.jpg"
+                   alt="<c:out value="${product.name}"/>" id="galleryMain" width="1200" height="1200">
+            </c:otherwise>
+          </c:choose>
         </div>
         <div class="gallery__thumbs" role="group" aria-label="Product images">
           <button class="gallery__thumb is-active" type="button" data-full="${pageContext.request.contextPath}/assets/images/pd-1.jpg" aria-label="View front three-quarter angle"><img 	src="${pageContext.request.contextPath}/assets/images/pd-1.jpg" alt="Alder sofa front three-quarter view"></button>
@@ -26,16 +39,18 @@
 
       <!-- info -->
       <div class="pdp__info">
-        <span class="pdp__eyebrow">Sofas · The Alder Collection</span>
-        <h1 id="pdp-h">Alder Two-Seat Sofa</h1>
+        <span class="pdp__eyebrow">
+          <c:out value="${empty product.categoryName ? 'Furniture' : product.categoryName}"/>
+        </span>
+        <h1 id="pdp-h"><c:out value="${product.name}"/></h1>
         <div class="pdp__rating">
           <span class="stars" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.8 5.9 20.8 7.1 14l-5-4.8 6.9-.9L12 2Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.8 5.9 20.8 7.1 14l-5-4.8 6.9-.9L12 2Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.8 5.9 20.8 7.1 14l-5-4.8 6.9-.9L12 2Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.8 5.9 20.8 7.1 14l-5-4.8 6.9-.9L12 2Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3 6.3 6.9.9-5 4.8 1.2 6.8L12 17.8 5.9 20.8 7.1 14l-5-4.8 6.9-.9L12 2Z"/></svg>
           </span>
           <span>4.9 · <a href="#" style="color:var(--walnut);text-decoration:underline;">412 reviews</a></span>
         </div>
-        <div class="pdp__price">$1,690 <del>$1,890</del> <span class="save">Save $200</span></div>
-        <p class="pdp__desc">A low, deep two-seater built on a solid-oak frame with feather-wrapped foam cushions. The Alder is upholstered in natural wool that softens beautifully with everyday use — a sofa designed to be your favourite seat for the next decade, not the next season.</p>
+        <div class="pdp__price">$<c:out value="${product.price}"/></div>
+        <p class="pdp__desc"><c:out value="${product.description}"/></p>
 
         <!-- fabric options -->
         <div class="opt">
@@ -66,8 +81,10 @@
             <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
           </div>
           <button class="btn btn--ember" type="button" id="pdpAdd"
-                  data-id="alder-sofa" data-name="Alder Two-Seat Sofa" data-price="1690" data-img="${pageContext.request.contextPath}/assets/images/pd-1.jpg">
-            Add to cart · $1,690
+                  data-id="${product.id}" data-name="<c:out value="${product.name}"/>"
+                  data-price="${product.price}"
+                  data-img="${pageContext.request.contextPath}/assets/images/${empty product.image ? 'pd-1.jpg' : product.image}">
+            Add to cart · $<c:out value="${product.price}"/>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
           </button>
         </div>

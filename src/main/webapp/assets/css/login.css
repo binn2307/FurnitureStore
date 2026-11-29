@@ -1,13 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f8f6f1;
+  color: #202020;
+  font-family: "Figtree", Arial, sans-serif;
+}
+
+.vh-100 {
+  min-height: calc(100vh - 1px);
+}
+
+.container-fluid,
+.container-fluid > .row {
+  min-height: inherit;
+}
+
+.container-fluid > .row {
+  margin: 0;
+}
+
+.container-fluid > .row > .col-sm-6 {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.h-custom-2 {
+  min-height: 100%;
+}
+
+.form-outline {
+  width: 100%;
+}
+
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #cfc9be;
+  min-height: 48px;
+  background: #fff;
+}
+
+.form-control:focus {
+  border-color: #709085;
+  box-shadow: 0 0 0 0.2rem rgba(112, 144, 133, 0.18);
+}
+
+.btn-info {
+  border: 0;
+  background: #709085;
+}
+
+.btn-info:hover,
+.btn-info:focus {
+  background: #5f7d72;
+}
+
+.text-muted,
+.link-info {
+  color: #709085 !important;
+}
+
+.alert {
+  border-radius: 6px;
+}
+
 .bg-image-vertical {
-position: relative;
-overflow: hidden;
-background-repeat: no-repeat;
-background-position: right center;
-background-size: auto 100%;
+  position: relative;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: auto 100%;
 }
 
 @media (min-width: 1025px) {
-.h-custom-2 {
-height: 100%;
-}
+  .h-custom-2 {
+    height: 100%;
+  }
 }
