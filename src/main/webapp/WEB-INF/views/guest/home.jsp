@@ -6,44 +6,44 @@
 
         <span id="top"></span>
         <!-- ===== hero ===== -->
-        <section class="hero wrap" aria-label="Featured collection">
+        <section class="hero wrap" aria-label="Bộ sưu tập nổi bật">
           <div class="hero__grid">
             <div class="hero__copy" data-reveal>
-              <span class="eyebrow">New · The Alder Collection</span>
-              <h1>Furniture made to be <em>lived in</em>.</h1>
-              <p class="hero__lead">Solid-oak frames, natural wool and honest joinery — home pieces built to soften with
-                age instead of falling apart in a season.</p>
+              <span class="eyebrow">Mới · Bộ sưu tập Alder</span>
+              <h1>Nội thất sinh ra để <em>gắn bó</em>.</h1>
+              <p class="hero__lead">Khung gỗ sồi tự nhiên, vải nỉ len mềm mại và kỹ nghệ mộc tinh xảo — những món đồ
+                bền đẹp theo năm tháng thay vì xuống cấp chỉ sau một mùa.</p>
               <div class="hero__actions">
                 <a href="#shop" class="btn btn--ember">
-                  Shop the collection
+                  Khám phá bộ sưu tập
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 6l6 6-6 6" />
                   </svg>
                 </a>
-                <a href="#craft" class="btn btn--line">How it's made</a>
+                <a href="#craft" class="btn btn--line">Quy trình chế tác</a>
               </div>
               <div class="hero__trust">
-                <div><b>25k+</b><span>homes furnished</span></div>
-                <div><b>4.9/5</b><span>from 3,100 reviews</span></div>
-                <div><b>10&nbsp;yr</b><span>frame guarantee</span></div>
+                <div><b>25k+</b><span>ngôi nhà tin dùng</span></div>
+                <div><b>4.9/5</b><span>từ 3.100 đánh giá</span></div>
+                <div><b>10&nbsp;năm</b><span>bảo hành khung gỗ</span></div>
               </div>
             </div>
 
             <div class="hero__art" data-reveal data-delay="2">
-              <span class="hero__badge">Best seller</span>
+              <span class="hero__badge">Bán chạy</span>
               <div class="hero__frame">
                 <img src="${pageContext.request.contextPath}/assets/images/hero.jpg"
-                  alt="Warm sunlit living room with a low oak-framed sofa, wool throw and a brass floor lamp"
+                  alt="Phòng khách ngập nắng với sofa khung gỗ sồi và đèn đứng"
                   width="1600" height="1000">
               </div>
               <div class="hero__card">
                 <img src="${pageContext.request.contextPath}/assets/images/prod-sofa.jpg"
-                  alt="Alder two-seat sofa in oatmeal wool" width="56" height="56">
+                  alt="Sofa Alder 2 chỗ bọc vải nỉ" width="56" height="56">
                 <div>
-                  <span class="k">Featured</span>
-                  <span class="t">Alder Two-Seat Sofa</span>
-                  <span class="p">$1,690</span>
+                  <span class="k">Nổi bật</span>
+                  <span class="t">Sofa Alder 2 Chỗ</span>
+                  <span class="p">12.500.000 ₫</span>
                 </div>
               </div>
             </div>
@@ -59,21 +59,21 @@
                 <path d="M14 10h4l3 3v3h-7z" />
                 <circle cx="7" cy="18" r="2" />
                 <circle cx="17" cy="18" r="2" />
-              </svg> Carbon-neutral delivery</span>
+              </svg> Giao hàng tiêu chuẩn xanh</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
                 stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z" />
                 <path d="m9 12 2 2 4-4" />
-              </svg> 10-year frame guarantee</span>
+              </svg> Bảo hành khung 10 năm</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
                 stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 1-4 2-6" />
-              </svg> FSC-certified timber</span>
+              </svg> Gỗ đạt chuẩn FSC</span>
             <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
                 stroke-linejoin="round" aria-hidden="true">
                 <path d="M4 12l4 4 12-12" />
                 <path d="M4 19h16" />
-              </svg> 100-night home trial</span>
+              </svg> Dùng thử 100 ngày</span>
           </div>
         </div>
 
@@ -81,10 +81,10 @@
         <section class="section wrap" id="categories" aria-labelledby="cat-h">
           <div class="section-head--between">
             <div>
-              <span class="eyebrow">Shop by room</span>
-              <h2 id="cat-h">Start where you live</h2>
+              <span class="eyebrow">Mua theo không gian</span>
+              <h2 id="cat-h">Bắt đầu từ căn phòng của bạn</h2>
             </div>
-            <a href="#shop" class="textlink">Browse everything
+            <a href="#shop" class="textlink">Xem tất cả
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                 stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6" />
@@ -94,11 +94,11 @@
           <div class="cats">
             <a class="cat" href="#shop" data-reveal>
               <img src="${pageContext.request.contextPath}/assets/images/cat-living.jpg"
-                alt="Styled living room with oak sofa and wool cushions" width="900" height="1120">
+                alt="Phòng khách với sofa gỗ sồi và gối tựa" width="900" height="1120">
               <div class="cat__body">
-                <span class="cat__count">64 pieces</span>
-                <h3>Living Room</h3>
-                <span class="cat__link">Shop living
+                <span class="cat__count">64 sản phẩm</span>
+                <h3>Phòng khách</h3>
+                <span class="cat__link">Xem phòng khách
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -108,11 +108,11 @@
             </a>
             <a class="cat" href="#shop" data-reveal data-delay="1">
               <img src="${pageContext.request.contextPath}/assets/images/cat-bedroom.jpg"
-                alt="Calm bedroom with a linen bed and bedside lamp" width="900" height="1120">
+                alt="Phòng ngủ nhẹ nhàng với giường gỗ và đèn đầu giường" width="900" height="1120">
               <div class="cat__body">
-                <span class="cat__count">38 pieces</span>
-                <h3>Bedroom</h3>
-                <span class="cat__link">Shop bedroom
+                <span class="cat__count">38 sản phẩm</span>
+                <h3>Phòng ngủ</h3>
+                <span class="cat__link">Xem phòng ngủ
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -122,11 +122,11 @@
             </a>
             <a class="cat" href="#shop" data-reveal data-delay="2">
               <img src="${pageContext.request.contextPath}/assets/images/cat-dining.jpg"
-                alt="Dining room with a solid oak table and woven chairs" width="900" height="1120">
+                alt="Phòng ăn với bàn gỗ sồi và ghế đan thủ công" width="900" height="1120">
               <div class="cat__body">
-                <span class="cat__count">45 pieces</span>
-                <h3>Dining</h3>
-                <span class="cat__link">Shop dining
+                <span class="cat__count">45 sản phẩm</span>
+                <h3>Phòng ăn</h3>
+                <span class="cat__link">Xem phòng ăn
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                     stroke-linejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 6l6 6-6 6" />
@@ -142,14 +142,19 @@
           <div class="wrap">
             <div class="section-head--between">
               <div>
-                <span class="eyebrow">The collection</span>
-                <h2 id="shop-h">Pieces we'd put in our own home</h2>
+                <span class="eyebrow">Bộ sưu tập</span>
+                <h2 id="shop-h">Những thiết kế dành riêng cho tổ ấm</h2>
               </div>
-              <div class="filters" role="tablist" aria-label="Lọc sản phẩm theo danh mục">
-                <button class="filter is-active" type="button" data-filter="all" role="tab" aria-selected="true">Tất
-                  cả</button>
+              <div class="filters" role="tablist" aria-label="Lọc sản phẩm theo danh mục"
+                   data-search-active="${not empty searchQuery}"
+                   data-home-url="${pageContext.request.contextPath}/home">
+                <c:set var="isAllActive" value="${empty activeCategorySlug or activeCategorySlug == 'all'}"/>
+                <button class="filter ${isAllActive ? 'is-active' : ''}" type="button" data-filter="all" role="tab"
+                        aria-selected="${isAllActive ? 'true' : 'false'}">Tất cả</button>
                 <c:forEach var="c" items="${categories}">
-                  <button class="filter" type="button" data-filter="${c.slug}" role="tab" aria-selected="false">
+                  <c:set var="isCatActive" value="${activeCategorySlug == c.slug}"/>
+                  <button class="filter ${isCatActive ? 'is-active' : ''}" type="button" data-filter="${c.slug}" role="tab"
+                          aria-selected="${isCatActive ? 'true' : 'false'}">
                     <c:out value="${c.name}" />
                   </button>
                 </c:forEach>
@@ -158,7 +163,16 @@
 
             <div class="products" id="products">
               <c:if test="${empty products}">
-                <p>Chưa có sản phẩm nào.</p>
+                <p style="grid-column: 1 / -1; text-align: center; padding: 2rem 0; color: #70685f;">
+                  <c:choose>
+                    <c:when test="${not empty searchQuery}">
+                      Không tìm thấy sản phẩm nào phù hợp với từ khóa "<strong><c:out value="${searchQuery}"/></strong>".
+                    </c:when>
+                    <c:otherwise>
+                      Chưa có sản phẩm nào.
+                    </c:otherwise>
+                  </c:choose>
+                </p>
               </c:if>
 
               <c:forEach var="p" items="${products}" varStatus="st">
@@ -215,17 +229,16 @@
         <section class="section wrap" id="lookbook" aria-labelledby="look-h">
           <div class="section-head--between">
             <div>
-              <span class="eyebrow">Room inspiration</span>
-              <h2 id="look-h">The Hearth lookbook</h2>
+              <span class="eyebrow">Cảm hứng bài trí</span>
+              <h2 id="look-h">Lookbook không gian Hearth</h2>
             </div>
-            <p class="d-none d-md-block" style="max-width:34ch;color:#5c4d3e;margin:0;">Real rooms styled by our team.
-              Hover any scene to shop the pieces inside it.</p>
+            <p class="d-none d-md-block" style="max-width:34ch;color:#5c4d3e;margin:0;">Những căn phòng thực tế được đội ngũ thiết kế phối hợp hài hòa.</p>
           </div>
           <div class="look">
             <a class="look__cell look__cell--tall" href="#shop" data-reveal>
               <img src="${pageContext.request.contextPath}/assets/images/look1.jpg"
-                alt="Warm living room styled with a boucle chair, oak table and layered textiles">
-              <span class="look__tag">Shop this room
+                alt="Phòng khách ấm áp với ghế bọc vải, bàn gỗ sồi và thảm dệt">
+              <span class="look__tag">Xem phòng khách
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -234,8 +247,8 @@
             </a>
             <a class="look__cell look__cell--wide" href="#shop" data-reveal data-delay="1">
               <img src="${pageContext.request.contextPath}/assets/images/look2.jpg"
-                alt="Console table styled with a ceramic lamp, books and dried grasses">
-              <span class="look__tag">Shop the entryway
+                alt="Kệ trang trí sảnh đón với đèn gốm và bình hoa">
+              <span class="look__tag">Xem góc sảnh
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -244,8 +257,8 @@
             </a>
             <a class="look__cell" href="#shop" data-reveal data-delay="2">
               <img src="${pageContext.request.contextPath}/assets/images/look3.jpg"
-                alt="Bedroom styled with linen bedding and a woven bench">
-              <span class="look__tag">Shop the bedroom
+                alt="Phòng ngủ tối giản với ga trải giường vải lanh">
+              <span class="look__tag">Xem phòng ngủ
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -254,8 +267,8 @@
             </a>
             <a class="look__cell" href="#shop" data-reveal>
               <img src="${pageContext.request.contextPath}/assets/images/showroom.jpg"
-                alt="Hearth showroom floor with sofas and lighting on display">
-              <span class="look__tag">Visit the showroom
+                alt="Showroom trưng bày sofa và đèn của Hearth">
+              <span class="look__tag">Tham quan showroom
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -264,8 +277,8 @@
             </a>
             <a class="look__cell look__cell--wide" href="#shop" data-reveal data-delay="1">
               <img src="${pageContext.request.contextPath}/assets/images/look4.jpg"
-                alt="Dining nook styled with an oak table, woven chairs and a pendant light">
-              <span class="look__tag">Shop the dining room
+                alt="Góc phòng ăn ấm cúng với bàn gỗ sồi và đèn thả trần">
+              <span class="look__tag">Xem phòng ăn
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -280,16 +293,14 @@
           <div class="wrap craft">
             <div class="craft__media" data-reveal>
               <div class="big"><img src="${pageContext.request.contextPath}/assets/images/craft-wood.jpg"
-                  alt="A maker planing a length of solid oak in the Hearth workshop" width="1200" height="900"></div>
+                  alt="Nghệ nhân gia công gỗ sồi tại xưởng Hearth" width="1200" height="900"></div>
               <div class="small"><img src="${pageContext.request.contextPath}/assets/images/craft-fabric.jpg"
-                  alt="Rolls of natural wool and linen upholstery fabric" width="600" height="600"></div>
+                  alt="Các cuộn vải len và lanh tự nhiên" width="600" height="600"></div>
             </div>
             <div data-reveal data-delay="1">
-              <span class="eyebrow">Materials &amp; craft</span>
-              <h2 id="craft-h">Fewer, better things — built by hand</h2>
-              <p class="craft__lead">Every Hearth piece starts as a plank of FSC-certified oak and a bolt of natural
-                fibre. We joint, glue and finish in one small workshop, then ship direct so you pay for the making, not
-                the middlemen.</p>
+              <span class="eyebrow">Chất liệu &amp; Chế tác</span>
+              <h2 id="craft-h">Ít hơn nhưng tốt hơn — chế tác thủ công</h2>
+              <p class="craft__lead">Mỗi sản phẩm Hearth bắt đầu từ những tấm gỗ sồi đạt chuẩn FSC và sợi vải tự nhiên. Chúng tôi gia công, lắp ráp và hoàn thiện trực tiếp tại xưởng để bạn nhận được giá trị thực sự.</p>
               <ul class="mat-list">
                 <li>
                   <span class="mat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -298,9 +309,8 @@
                       <path d="M12 21V11" />
                     </svg></span>
                   <div>
-                    <h4>Solid, FSC-certified oak</h4>
-                    <p>Kiln-dried hardwood frames with mortise-and-tenon joints — no chipboard, no staples, no
-                      shortcuts.</p>
+                    <h4>Gỗ sồi nguyên khối chuẩn FSC</h4>
+                    <p>Khung gỗ sấy khô ghép mộng truyền thống — nói không với gỗ ép công nghiệp kém bền.</p>
                   </div>
                 </li>
                 <li>
@@ -309,8 +319,8 @@
                       <path d="M4 7c4-3 12-3 16 0M4 12c4-3 12-3 16 0M4 17c4-3 12-3 16 0" />
                     </svg></span>
                   <div>
-                    <h4>Natural wool &amp; linen</h4>
-                    <p>Upholstery woven from undyed and plant-dyed fibres that soften and deepen in colour with age.</p>
+                    <h4>Vải len &amp; lanh tự nhiên</h4>
+                    <p>Vải bọc dệt từ sợi thiên nhiên thoáng khí, càng sử dụng lâu càng mềm mại và bền màu.</p>
                   </div>
                 </li>
                 <li>
@@ -321,12 +331,12 @@
                       <circle cx="12" cy="12" r="3" />
                     </svg></span>
                   <div>
-                    <h4>Plant-based finishes</h4>
-                    <p>Hard-wax oils instead of plastic lacquers — repairable at home and safe around kids and pets.</p>
+                    <h4>Sơn dầu thực vật an toàn</h4>
+                    <p>Phủ dầu sáp tự nhiên dễ dàng bảo dưỡng tại nhà, an toàn tuyệt đối cho trẻ nhỏ và thú cưng.</p>
                   </div>
                 </li>
               </ul>
-              <a href="#shop" class="btn btn--walnut mt-2">Shop the workshop
+              <a href="#shop" class="btn btn--walnut mt-2">Xem sản phẩm xưởng
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
@@ -342,22 +352,21 @@
               alt="" width="1600" height="900"></div>
           <div class="wrap sale__inner">
             <div data-reveal>
-              <span class="eyebrow" style="color:var(--honey-soft)">Midsummer Sale</span>
-              <h2 id="sale-h">Up to <em>30% off</em> sofas, lighting &amp; rugs</h2>
-              <p>Our biggest event of the year ends soon. Free carbon-neutral delivery on everything over $250 — no code
-                needed.</p>
-              <a href="#shop" class="btn btn--ember">Shop the sale
+              <span class="eyebrow" style="color:var(--honey-soft)">Ưu đãi giữa mùa</span>
+              <h2 id="sale-h">Giảm đến <em>30%</em> cho sofa, đèn &amp; thảm</h2>
+              <p>Sự kiện ưu đãi lớn nhất năm sắp kết thúc. Miễn phí giao hàng cho đơn từ 5.000.000 ₫ — không cần nhập mã.</p>
+              <a href="#shop" class="btn btn--ember">Mua sắm ngay
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                   stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg>
               </a>
             </div>
-            <div class="countdown" id="countdown" data-reveal data-delay="1" aria-label="Time remaining in the sale">
-              <div class="count-cell"><b id="cd-d">04</b><span>Days</span></div>
-              <div class="count-cell"><b id="cd-h">12</b><span>Hrs</span></div>
-              <div class="count-cell"><b id="cd-m">45</b><span>Min</span></div>
-              <div class="count-cell"><b id="cd-s">30</b><span>Sec</span></div>
+            <div class="countdown" id="countdown" data-reveal data-delay="1" aria-label="Thời gian ưu đãi còn lại">
+              <div class="count-cell"><b id="cd-d">04</b><span>Ngày</span></div>
+              <div class="count-cell"><b id="cd-h">12</b><span>Giờ</span></div>
+              <div class="count-cell"><b id="cd-m">45</b><span>Phút</span></div>
+              <div class="count-cell"><b id="cd-s">30</b><span>Giây</span></div>
             </div>
           </div>
         </section>
@@ -365,9 +374,9 @@
         <!-- ===== reviews ===== -->
         <section class="section wrap" id="reviews" aria-labelledby="rev-h">
           <div class="section-head section-head--center">
-            <span class="eyebrow eyebrow--center">Loved at home</span>
-            <h2 id="rev-h">4.9 out of 5, across 3,100 reviews</h2>
-            <p>Verified buyers on what it's like to live with a Hearth piece.</p>
+            <span class="eyebrow eyebrow--center">Khách hàng tin yêu</span>
+            <h2 id="rev-h">4.9 / 5 sao từ hơn 3.100 đánh giá</h2>
+            <p>Cảm nhận thực tế từ những khách hàng đã gắn bó cùng nội thất Hearth.</p>
           </div>
           <div class="reviews-grid">
             <figure class="review" data-reveal>
@@ -455,23 +464,22 @@
           <div class="news" data-reveal>
             <div class="news__grid">
               <div>
-                <span class="eyebrow" style="color:#fff">The Hearth list</span>
-                <h2 id="news-h">Get 10% off your first order</h2>
-                <p>New arrivals, styling notes and early access to sales — about twice a month, never more.</p>
+                <span class="eyebrow" style="color:#fff">Bản tin Hearth</span>
+                <h2 id="news-h">Nhận ưu đãi 10% cho đơn hàng đầu tiên</h2>
+                <p>Cập nhật sản phẩm mới, gợi ý bài trí không gian và thông tin khuyến mãi sớm nhất.</p>
               </div>
               <div>
                 <form class="news__form" id="newsForm" novalidate>
-                  <label class="sr-only" for="newsEmail">Email address</label>
-                  <input type="email" id="newsEmail" name="email" placeholder="you@email.com" autocomplete="email"
+                  <label class="sr-only" for="newsEmail">Địa chỉ email</label>
+                  <input type="email" id="newsEmail" name="email" placeholder="email@cuaban.com" autocomplete="email"
                     required>
-                  <button class="btn btn--walnut" type="submit">Get my 10%</button>
+                  <button class="btn btn--walnut" type="submit">Nhận ưu đãi 10%</button>
                 </form>
                 <p class="news__msg" id="newsMsg" role="status" aria-live="polite"></p>
-                <p class="news__fine">By subscribing you agree to our privacy policy. Unsubscribe anytime.</p>
+                <p class="news__fine">Bằng việc đăng ký, bạn đồng ý với chính sách bảo mật của chúng tôi.</p>
               </div>
             </div>
           </div>
         </section>
-        </main>
 
         <%@ include file="/WEB-INF/views/common/footer.jsp" %>

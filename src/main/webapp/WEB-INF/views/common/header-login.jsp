@@ -1,10 +1,11 @@
+<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" %>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>${pageTitle}</title>
-  <meta name="description" content="Hearth is a furniture and home decor shop built on solid oak, natural wool and honest joinery. Shop sofas, lighting, tables and textiles for every room. Free Bootstrap 5 template by uiCookies.">
+  <title>${pageTitle} · Hearth Furniture</title>
+  <meta name="description" content="Hearth — Cửa hàng nội thất gỗ tự nhiên và phụ kiện trang trí nhà cửa.">
 
   <!-- Google Fonts: Fraunces (display) + Figtree (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,9 +14,8 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css">
   <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/login.css">
 </head>
 <body>
-
   <main id="main">
-    

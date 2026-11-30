@@ -1,66 +1,68 @@
 <%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" %>
 <%@ taglib prefix="c" uri="jakarta.tags.core" %>
-<c:set var="pageTitle" value="Login"/>
+<c:set var="pageTitle" value="Đăng nhập"/>
 <%@ include file="/WEB-INF/views/common/header-login.jsp" %>
 
-<section class="vh-100">
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-sm-6 text-black">
+<section class="auth-section">
+  <div class="container-fluid px-0">
+    <div class="row g-0 min-vh-100">
+      <div class="col-lg-6 auth-panel">
+        <div class="auth-card">
+          <a class="auth-brand" href="${pageContext.request.contextPath}/home">
+            <span class="auth-brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-.6.1-1.2.3-1.7C7 10 6 12 6 14a6 6 0 0 0 12 0c0-4-3-8-6-11Z"/></svg>
+            </span>
+            Hearth
+          </a>
 
-        <div class="px-5 ms-xl-4">
-          <i class="fas fa-crow fa-2x me-3 pt-5 mt-xl-4" style="color: #709085;"></i>
-          <span class="h1 fw-bold mb-0">Logo</span>
-        </div>
+          <h1 class="auth-title">Đăng nhập</h1>
+          <p class="auth-subtitle">Chào mừng bạn quay lại với Hearth Furniture.</p>
 
-        <div class="d-flex align-items-center h-custom-2 px-5 ms-xl-4 mt-5 pt-5 pt-xl-0 mt-xl-n5">
+          <c:if test="${not empty error}">
+            <div class="alert alert-danger py-2 mb-3" role="alert">
+              <c:out value="${error}"/>
+            </div>
+          </c:if>
 
-          <form action="${pageContext.request.contextPath}/login" method="post" style="width: 23rem;">
+          <c:if test="${not empty success}">
+            <div class="alert alert-success py-2 mb-3" role="alert">
+              <c:out value="${success}"/>
+            </div>
+          </c:if>
 
-            <h3 class="fw-normal mb-3 pb-3" style="letter-spacing: 1px;">Log in</h3>
-
-            <c:if test="${not empty error}">
-              <div class="alert alert-danger py-2 mb-3" role="alert">
-                ${error}
-              </div>
-            </c:if>
-
-            <c:if test="${not empty success}">
-              <div class="alert alert-success py-2 mb-3" role="alert">
-                ${success}
-              </div>
-            </c:if>
-
-            <div data-mdb-input-init class="form-outline mb-4">
-              <input type="text" id="form2Example18" name="username" value="${param.username}"
-                     class="form-control form-control-lg" required />
-              <label class="form-label" for="form2Example18">Username</label>
+          <form action="${pageContext.request.contextPath}/login" method="post">
+            <div class="mb-3">
+              <label class="form-label fw-medium" for="loginUsername">Tên đăng nhập</label>
+              <input type="text" id="loginUsername" name="username" value="<c:out value='${param.username}'/>"
+                     class="form-control" placeholder="Nhập tên đăng nhập" required autofocus>
             </div>
 
-            <div data-mdb-input-init class="form-outline mb-4">
-              <input type="password" id="form2Example28" name="password"
-                     class="form-control form-control-lg" required />
-              <label class="form-label" for="form2Example28">Password</label>
+            <div class="mb-4">
+              <label class="form-label fw-medium" for="loginPassword">Mật khẩu</label>
+              <input type="password" id="loginPassword" name="password"
+                     class="form-control" placeholder="Nhập mật khẩu" required>
             </div>
 
-            <div class="pt-1 mb-4">
-              <button data-mdb-button-init data-mdb-ripple-init
-                      class="btn btn-info btn-lg btn-block" type="submit">Login</button>
+            <div class="mb-4">
+              <button class="btn-auth" type="submit">Đăng nhập</button>
             </div>
 
-            <p class="small mb-5 pb-lg-2"><a class="text-muted" href="#!">Forgot password?</a></p>
-            <p>Don't have an account?
-              <a href="${pageContext.request.contextPath}/register" class="link-info">Register here</a>
+            <p class="mb-2 text-muted">
+              Chưa có tài khoản?
+              <a href="${pageContext.request.contextPath}/register" class="auth-link">Đăng ký ngay</a>
             </p>
-
+            <p class="mb-0">
+              <a href="${pageContext.request.contextPath}/home" class="text-muted text-decoration-none" style="font-size: 0.9rem;">
+                ← Quay lại trang chủ
+              </a>
+            </p>
           </form>
-
         </div>
-
       </div>
-      <div class="col-sm-6 px-0 d-none d-sm-block">
-        <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-login-form/img3.webp"
-          alt="Login image" class="w-100 vh-100" style="object-fit: cover; object-position: left;">
+
+      <div class="col-lg-6 d-none d-lg-block auth-cover">
+        <img src="${pageContext.request.contextPath}/assets/images/showroom.jpg"
+             alt="Không gian trưng bày nội thất Hearth">
       </div>
     </div>
   </div>
