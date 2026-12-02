@@ -1,3 +1,4 @@
+<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" %>
   </main>
 
  <!-- ===== footer ===== -->
@@ -5,13 +6,13 @@
     <div class="wrap">
       <div class="footer__top">
         <div>
-          <a class="brand" href="#top" aria-label="Hearth — home">
+          <a class="brand" href="${pageContext.request.contextPath}/home#top" aria-label="Hearth — Trang chủ">
             <span class="brand__mark" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-.6.1-1.2.3-1.7C7 10 6 12 6 14a6 6 0 0 0 12 0c0-4-3-8-6-11Z"/></svg>
             </span>
             Hearth
           </a>
-          <p class="footer__about">Furniture and home goods built from solid oak and natural fibre, shipped direct from one small workshop in Portland, Oregon.</p>
+          <p class="footer__about">Nội thất và đồ trang trí chế tác từ gỗ sồi tự nhiên và vải sợi cao cấp, mang đến sự ấm cúng bền vững cho ngôi nhà Việt.</p>
           <div class="footer__social">
             <a href="#" aria-label="Hearth on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a>
             <a href="#" aria-label="Hearth on Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20c-.5-1.5-.3-3 .2-4.7l1.3-5.2c-.3-.6-.4-1.4-.4-2 0-1.9 1.1-3.3 2.5-3.3 1.2 0 1.8.9 1.8 2 0 1.2-.8 3-1.2 4.7-.3 1.4.7 2.5 2 2.5 2.4 0 4-3.1 4-6.7 0-2.8-1.9-4.9-5.3-4.9A6 6 0 0 0 7.5 13c.4.7.8 1.1.6 1.9-.2.8-.6 1-.9.5"/></svg></a>
@@ -21,7 +22,7 @@
         </div>
       </div>
       <div class="footer__bar">
-        <p style="margin:0;">© 2026 Hearth Goods Co. · Free template by <a href="https://www.uicookies.com/">uiCookies</a></p>
+        <p style="margin:0;">© 2026 Hearth Furniture · Bản quyền thuộc về Hearth Goods Co.</p>
       </div>
     </div>
   </footer>

@@ -227,22 +227,43 @@
 
   /* ==================================================== product filter */
   function initFilters() {
+    var container = document.querySelector('.filters');
     var filters = document.querySelectorAll('.filter[data-filter]');
     var cards = document.querySelectorAll('#products .card');
-    if (!filters.length || !cards.length) return;
+    if (!filters.length) return;
+
+    function applyCardFilter(val) {
+      cards.forEach(function (c) {
+        var show = val === 'all' || c.getAttribute('data-cat') === val;
+        c.classList.toggle('is-hidden', !show);
+      });
+    }
+
+    var initialActive = document.querySelector('.filter.is-active[data-filter]');
+    if (initialActive && cards.length) {
+      var initialVal = initialActive.getAttribute('data-filter');
+      if (initialVal && initialVal !== 'all') {
+        applyCardFilter(initialVal);
+      }
+    }
+
     filters.forEach(function (f) {
       f.addEventListener('click', function () {
+        var val = f.getAttribute('data-filter');
+        if (container && container.dataset.searchActive === 'true') {
+          var homeUrl = container.dataset.homeUrl || 'home';
+          window.location.href = val === 'all'
+            ? (homeUrl + '#shop')
+            : (homeUrl + '?cat=' + encodeURIComponent(val) + '#shop');
+          return;
+        }
         filters.forEach(function (x) {
           x.classList.remove('is-active');
           x.setAttribute('aria-selected', 'false');
         });
         f.classList.add('is-active');
         f.setAttribute('aria-selected', 'true');
-        var val = f.getAttribute('data-filter');
-        cards.forEach(function (c) {
-          var show = val === 'all' || c.getAttribute('data-cat') === val;
-          c.classList.toggle('is-hidden', !show);
-        });
+        applyCardFilter(val);
       });
     });
   }
@@ -365,10 +386,22 @@
     });
   }
 
+  /* ==================================================== inline header search */
+  function initSearch() {
+    var input = document.getElementById('searchInput');
+    var form = document.getElementById('searchForm');
+    if (!input || !form) return;
+
+    form.addEventListener('submit', function () {
+      input.value = input.value.trim();
+    });
+  }
+
   /* ==================================================== boot */
   document.addEventListener('DOMContentLoaded', function () {
     initHeaderStuck();
     initMobileNav();
+    initSearch();
     initCart();
     initAddButtons();
     initWishlist();
