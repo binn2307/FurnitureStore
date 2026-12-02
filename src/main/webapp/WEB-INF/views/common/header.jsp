@@ -81,6 +81,11 @@
                 <li>
                   <a class="dropdown-item" href="${pageContext.request.contextPath}/orders">Theo dõi đơn hàng</a>
                 </li>
+                <c:if test="${sessionScope.account.role == 'USER'}">
+                  <li>
+                    <a class="dropdown-item" href="${pageContext.request.contextPath}/user/dashboard">Trang cá nhân</a>
+                  </li>
+                </c:if>
                 <c:if test="${sessionScope.account.role == 'ADMIN'}">
                   <li>
                     <a class="dropdown-item" href="${pageContext.request.contextPath}/admin/dashboard">Trang quản trị</a>

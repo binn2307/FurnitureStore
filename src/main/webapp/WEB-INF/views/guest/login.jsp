@@ -10,7 +10,7 @@
         <div class="auth-card">
           <a class="auth-brand" href="${pageContext.request.contextPath}/home">
             <span class="auth-brand__mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-.6.1-1.2.3-1.7C7 10 6 12 6 14a6 6 0 0 0 12 0c0-4-3-8-6-11Z"/></svg>
+              <svg viewBox="0 2 50 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 3 3.5 5 3.5 7a3.5 3.5 0 0 1-7 0c0-.6.1-1.2.3-1.7C7 10 6 12 6 14a6 6 0 0 0 12 0c0-4-3-8-6-11Z"/></svg>
             </span>
             Hearth
           </a>

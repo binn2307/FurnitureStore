@@ -25,7 +25,7 @@ public class LoginServlet extends HttpServlet {
             if ("ADMIN".equalsIgnoreCase(currentUser.getRole())) {
                 resp.sendRedirect(req.getContextPath() + "/admin/dashboard");
             } else {
-                resp.sendRedirect(req.getContextPath() + "/home");
+                resp.sendRedirect(req.getContextPath() + "/user/dashboard");
             }
             return;
         }
@@ -67,7 +67,7 @@ public class LoginServlet extends HttpServlet {
                 if ("ADMIN".equalsIgnoreCase(user.getRole())) {
                     resp.sendRedirect(req.getContextPath() + "/admin/dashboard");
                 } else {
-                    resp.sendRedirect(req.getContextPath() + "/home");
+                    resp.sendRedirect(req.getContextPath() + "/user/dashboard");
                 }
             } else {
                 req.setAttribute("error", "Tên đăng nhập hoặc mật khẩu không chính xác!");

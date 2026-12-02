@@ -30,7 +30,20 @@ public class AuthorizationFilter implements Filter {
         HttpSession session = request.getSession(false);
         User user = (session != null) ? (User) session.getAttribute("account") : null;
 
-        // 2. Chặn khu vực chỉ dành cho ADMIN (/admin/*)
+        // 2. Khu vực tài khoản chỉ dành cho USER đã đăng nhập.
+        if (path.equals("/user") || path.startsWith("/user/")) {
+            if (user == null) {
+                response.sendRedirect(contextPath + "/login");
+                return;
+            }
+            if (!"USER".equalsIgnoreCase(user.getRole())) {
+                response.sendError(HttpServletResponse.SC_FORBIDDEN,
+                        "Khu vực này chỉ dành cho tài khoản khách hàng.");
+                return;
+            }
+        }
+
+        // 3. Chặn khu vực chỉ dành cho ADMIN (/admin/*)
         if (path.equals("/admin") || path.startsWith("/admin/")) {
             if (user == null) {
                 response.sendRedirect(contextPath + "/login");
@@ -42,7 +55,7 @@ public class AuthorizationFilter implements Filter {
             }
         }
 
-        // 3. Chặn các trang yêu cầu đăng nhập của khách hàng
+        // 4. Chặn các trang yêu cầu đăng nhập của khách hàng
         if (isProtectedPath(path)) {
             if (user == null) {
                 response.sendRedirect(contextPath + "/login");

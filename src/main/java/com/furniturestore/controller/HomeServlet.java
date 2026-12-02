@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
-@WebServlet("/home")
+@WebServlet(urlPatterns = {"/home", "/user/dashboard"})
 public class HomeServlet extends HttpServlet {
     private final ProductDAO productDAO = new ProductDAO();
     private final CategoryDAO categoryDAO = new CategoryDAO();
@@ -55,7 +55,10 @@ public class HomeServlet extends HttpServlet {
         } catch (SQLException e) {
             throw new ServletException("Unable to load home page data", e);
         }
-        req.getRequestDispatcher("/WEB-INF/views/guest/home.jsp").forward(req, resp);
+        String view = "/user/dashboard".equals(req.getServletPath())
+                ? "/WEB-INF/views/user/user-dashboard.jsp"
+                : "/WEB-INF/views/guest/home.jsp";
+        req.getRequestDispatcher(view).forward(req, resp);
     }
 
     private String resolveCategorySlug(String keyword, List<Product> products, List<Category> categories) {
