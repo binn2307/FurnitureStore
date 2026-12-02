@@ -88,6 +88,17 @@ public class UserDAO {
         }
     }
 
+    public void updateProfile(int id, String fullName, String email) throws SQLException {
+        String sql = "UPDATE `user` SET fullname = ?, email = ? WHERE id = ?";
+        try (Connection conn = DBConnection.getConnection();
+             PreparedStatement ps = conn.prepareStatement(sql)) {
+            ps.setString(1, fullName);
+            ps.setString(2, email);
+            ps.setInt(3, id);
+            ps.executeUpdate();
+        }
+    }
+
     public void delete(int id) throws SQLException {
         String sql = "DELETE FROM `user` WHERE id = ?";
         try (Connection conn = DBConnection.getConnection();

@@ -4,6 +4,7 @@ import com.furniturestore.dao.CategoryDAO;
 import com.furniturestore.dao.ProductDAO;
 import com.furniturestore.model.Category;
 import com.furniturestore.model.Product;
+import com.furniturestore.model.User;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.*;
@@ -22,6 +23,20 @@ public class HomeServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
             throws ServletException, IOException {
+        if ("/home".equals(req.getServletPath())) {
+            HttpSession session = req.getSession(false);
+            if (session != null && session.getAttribute("account") instanceof User user) {
+                if ("ADMIN".equalsIgnoreCase(user.getRole())) {
+                    resp.sendRedirect(req.getContextPath() + "/admin/dashboard");
+                    return;
+                }
+                if ("USER".equalsIgnoreCase(user.getRole())) {
+                    resp.sendRedirect(req.getContextPath() + "/user/dashboard");
+                    return;
+                }
+            }
+        }
+
         req.setCharacterEncoding("UTF-8");
         String query = req.getParameter("q");
         String keyword = (query != null) ? query.trim() : "";

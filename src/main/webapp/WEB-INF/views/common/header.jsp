@@ -81,6 +81,9 @@
                 <li>
                   <a class="dropdown-item" href="${pageContext.request.contextPath}/orders">Theo dõi đơn hàng</a>
                 </li>
+                <li>
+                  <a class="dropdown-item" href="${pageContext.request.contextPath}/profile">Thông tin cá nhân</a>
+                </li>
                 <c:if test="${sessionScope.account.role == 'USER'}">
                   <li>
                     <a class="dropdown-item" href="${pageContext.request.contextPath}/user/dashboard">Trang cá nhân</a>
